@@ -2,13 +2,27 @@
 
 **BJUT Open**　·　73 门课程　·　292 条记录　·　319 个公开原件链接
 
-选课程，按学年和卷别找题。点「原件」可在来源仓库查看文件，有单独的答案就列在同一行。
+## 下载试卷
+
+选课程 → 找学年和卷别 → 点 **下载试题** 或 **下载答案**。想先看卷面可点旁边的 **原址**。
+
+绿色 Code 菜单里的 Download ZIP 只打包目录。下面的下载链接直接取自原仓库。
 
 ## 常用课程
 
 [高等数学（上）](math.md#calculus-1)　·　[高等数学（下）](math.md#calculus-2)　·　[线性代数](math.md#linear-algebra)　·　[概率统计](math.md#probability)
 
 [大学物理（上）](science.md#physics-1)　·　[大学物理（下）](science.md#physics-2)　·　[工程力学](engineering.md#mechanics)　·　[有机化学](science.md#organic-chemistry)
+
+| 课程 | 年份与考试 | 直接下载 |
+| :-- | :-- | :-- |
+| [高等数学（上）](math.md#calculus-1) | 2024–2025 期中试卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E5%B7%A5%EF%BC%89/24-25-1%E9%AB%98%E6%95%B0%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98.pdf) · [下载答案](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E5%B7%A5%EF%BC%89/24-25-1%E6%9C%9F%E4%B8%AD%E7%AD%94%E6%A1%88.pdf) |
+| [高等数学（上）](math.md#calculus-1) | 2024–2025 期末试卷 A 卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E5%B7%A5%EF%BC%89/2024-2025%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7A.pdf) · [下载答案](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E5%B7%A5%EF%BC%89/2024-2025%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7A%E7%AD%94%E6%A1%88.pdf) |
+| [高等数学（下）](math.md#calculus-2) | 2024–2025 期末试卷 A 卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%EF%BC%88%E5%B7%A5%EF%BC%89/2024-2025-2%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7A%E5%8D%B7.pdf) |
+| [线性代数](math.md#linear-algebra) | 2021 年 期末试卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E5%B7%A5%EF%BC%89/2021%E5%B9%B4%E3%80%8A%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf) |
+| [概率统计](math.md#probability) | 2021–2022 期末试卷 B 卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%EF%BC%88%E5%B7%A5%EF%BC%89/2021-2022%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%201%20%E5%AD%A6%E6%9C%9F%E3%80%8A%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E3%80%8B%EF%BC%88%E5%B7%A5%E7%B1%BB%20%EF%BC%89%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%20B%20%E5%8D%B7%281%29.pdf) |
+| [大学物理（上）](science.md#physics-1) | 2024 年 期末试卷 A 卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/2024%20A.pdf) |
+| [大学物理（下）](science.md#physics-2) | 2018–2019 期末试卷 A 卷 | [下载试题](https://github.com/bjut-swift/BJUT-Helper/raw/b1e1f77e83cfb019809384731ac9871aac5d5c6d/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/18-19%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%862.pdf) |
 
 ## 按学科查找
 
@@ -45,7 +59,8 @@
 
 ## 怎么读这份索引
 
-- **原件**链接到上游公开文件，可能包含作答痕迹。**含答案**指题答合在一份文件中。只找到答案时单独列为**答案**。未注明格式的文件为 PDF。
+- **下载题卷含答案** 表示题答合在同一文件。只找到答案时单列答案。未注明格式的为 PDF，原件可能含作答痕迹。
+- 如果直接下载没有反应，进入课程页点 **原址**，再点文件右上角的 **↓ Download raw file**。在手机浏览器中也可以打开预览后存储到文件。
 - 同一学年的 A 卷可能有多个版本。选高数时可核对第一大题的题型，或看第 3 题考什么，再选对应的答案。
 - 记录按课程和考试分组，多个格式或单独的答案可共用一行。只标年份的沿用原标注，不自行补全学年。补考单列。
 
